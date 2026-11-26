@@ -1,0 +1,60 @@
+// Mock categories — set an `image` path (e.g. "/images/categories/phones.jpg")
+// once real photography is ready; the card renders a premium placeholder until then.
+// `subcategories` anticipates the Phase 2 request-form drill-down.
+export const categories = [
+  {
+    id: "phones",
+    name: "Phones",
+    blurb: "Flagship and mid-range handsets, sourced to spec",
+    stat: "140+ sourced",
+    icon: "phone",
+    featured: true,
+    tint: "from-sky-300/15 via-transparent to-transparent",
+    subcategories: ["iPhone", "Samsung", "Google Pixel", "Xiaomi", "Other"],
+  },
+  {
+    id: "laptops",
+    name: "Laptops",
+    blurb: "MacBooks, ThinkPads & gaming rigs",
+    stat: "85+ sourced",
+    icon: "laptop",
+    tint: "from-violet-300/15 via-transparent to-transparent",
+    subcategories: ["HP", "Dell", "Lenovo", "Apple", "Other"],
+  },
+  {
+    id: "smartwatches",
+    name: "Smartwatches",
+    blurb: "Apple Watch, Galaxy Watch, Amazfit",
+    stat: "60+ sourced",
+    icon: "watch",
+    tint: "from-emerald-300/15 via-transparent to-transparent",
+    subcategories: ["Apple Watch", "Samsung Galaxy Watch", "Garmin", "Fitbit", "Other"],
+  },
+  {
+    id: "gaming",
+    name: "Gaming",
+    blurb: "Consoles, controllers & gear",
+    stat: "70+ sourced",
+    icon: "gamepad",
+    tint: "from-rose-300/15 via-transparent to-transparent",
+    subcategories: ["PlayStation", "Xbox", "Nintendo", "PC Gaming", "Other"],
+  },
+  {
+    id: "accessories",
+    name: "Accessories",
+    blurb: "Audio, chargers, cases & extras",
+    stat: "200+ sourced",
+    icon: "headphones",
+    tint: "from-amber-300/15 via-transparent to-transparent",
+    subcategories: ["Headphones", "Chargers", "Cases", "Cables", "Other"],
+  },
+  {
+    id: "clothing",
+    name: "Clothing",
+    blurb: "Sneakers, streetwear & fashion fits",
+    stat: "120+ sourced",
+    icon: "shirt",
+    tint: "from-slate-300/20 via-transparent to-transparent",
+    subcategories: ["Sneakers", "Sportswear", "Streetwear", "Other"],
+  },
+]

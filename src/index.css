@@ -1,0 +1,114 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root,
+.dark {
+  --c-base: #101010;
+  --c-panel: #191919;
+  --c-panel-2: #252525;
+  --c-edge: #343434;
+  --c-ink: #F4F1E9;
+  --c-muted: #A6A6A6;
+  --c-silver: #C9A45C;
+  --c-gold: #C9A45C;
+}
+
+@theme inline {
+  --color-base: var(--c-base);
+  --color-panel: var(--c-panel);
+  --color-panel-2: var(--c-panel-2);
+  --color-edge: var(--c-edge);
+  --color-ink: var(--c-ink);
+  --color-muted: var(--c-muted);
+  --color-silver: var(--c-silver);
+  --color-gold: var(--c-gold);
+
+  --font-display: "Manrope", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+}
+
+@utility chamfer {
+  clip-path: polygon(
+    18px 0,
+    100% 0,
+    100% calc(100% - 18px),
+    calc(100% - 18px) 100%,
+    0 100%,
+    0 18px
+  );
+}
+
+@utility chamfer-sm {
+  clip-path: polygon(
+    9px 0,
+    100% 0,
+    100% calc(100% - 9px),
+    calc(100% - 9px) 100%,
+    0 100%,
+    0 9px
+  );
+}
+
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, var(--c-edge) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--c-edge) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+@utility bg-dotgrid {
+  background-image: radial-gradient(var(--c-edge) 1.2px, transparent 1.2px);
+  background-size: 22px 22px;
+}
+
+@utility text-chrome {
+  background-image: linear-gradient(
+    100deg,
+    #F4F1E9 0%,
+    #C9A45C 50%,
+    #F4F1E9 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Shared page width: used by the navbar, every page and every section */
+@utility site-container {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 80rem;
+  padding-inline: 1.25rem;
+
+  @media (min-width: 40rem) {
+    padding-inline: 2rem;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-base text-ink font-body antialiased;
+}
+
+::selection {
+  background: #C9A45C;
+  color: #101010;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid #C9A45C;
+  outline-offset: 3px;
+}
